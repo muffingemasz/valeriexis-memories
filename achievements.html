@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Valeriexi - Achievements</title>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya&family=Lato&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Lato', sans-serif;
+      margin: 0;
+      background: #b3ddff;
+    }
+
+    header {
+      background: #322bbb;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    nav {
+      background: #4739cc;
+      text-align: center;
+      padding: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    nav a {
+      color: white;
+      margin: 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #c3e6f9;
+      transform: scale(1.1);
+    }
+
+    .container {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    h1,h2 {
+      font-family: 'Alegreya', serif;
+    }
+
+    .achievement {
+      background: #fff;
+      margin: 25px auto;
+      padding: 25px;
+      border-radius: 15px;
+      max-width: 700px;
+      text-align: left;
+      box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+      border-left: 8px solid #8e44ad;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .achievement:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 20px rgba(0,0,0,0.3);
+    }
+
+    .achievement img {
+      width: 100%;
+      border-radius: 12px;
+      margin-top: 15px;
+      border: 2px solid #8e44ad;
+    }
+
+    .achievement h3 {
+      margin-top: 0;
+      color: #8e44ad;
+    }
+
+    .achievement p {
+      margin-bottom: 8px;
+      line-height: 1.4;
+    }
+
+    /* MUSIC BUTTON */
+
+    #music-btn{
+      position:fixed;
+      bottom:20px;
+      right:20px;
+      background:#322bbb;
+      color:white;
+      font-size:24px;
+      padding:12px 15px;
+      border-radius:50%;
+      cursor:pointer;
+      box-shadow:0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    #music-btn:hover{
+      background:#1f1a85;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Valeriexi</h1>
+  <p>The 10th Generation of Thursina IIBS</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About Us</a>
+  <a href="events.html">Events</a>
+  <a href="achievements.html">Achievements</a>
+  <a href="socials.html">Socials</a>
+  <a href="educators.html">Educators</a>
+  <a href="outing.html">Outing</a>
+</nav>
+
+<!-- Music Button -->
+<div id="music-btn">🎵</div>
+
+<!-- Music -->
+<audio id="bg-music" loop>
+  <source src="music/raindance.mp3.mp3" type="audio/mpeg">
+</audio>  
+
+<div class="container">
+
+  <h2>Our Achievements</h2>
+  <h2>Raindance - Dave, Tems</h2>
+
+  <div class="achievement">
+    <h3>SICF 2024</h3>
+    <p><strong>Date:</strong> July, 2024</p>
+    <p>Thursina Voice reach Silver Medal on Singapore International Choir Festival.</p>
+    <img src="https://i.imgur.com/5uQeXAX.jpeg">
+  </div>
+
+  <div class="achievement">
+    <h3>AYIMUN-17 2025</h3>
+    <p><strong>Date:</strong> 2025</p>
+    <p>Valeriexi joined the AYIMUN-17 2025 as a delegate.</p>
+    <img src="https://i.imgur.com/UQ9CvGd.jpeg">
+  </div>
+
+  <div class="achievement">
+    <h3>BICF 2025</h3>
+    <p><strong>Date:</strong> 2025</p>
+    <p>Thursina Voice reach Gold Medal on Bali International Choir Festival.</p>
+    <img src="https://i.imgur.com/Fmvlskt.jpeg">
+  </div>
+
+  <div class="achievement">
+    <h3>IBCF 2024</h3>
+    <p><strong>Date:</strong> 2024</p>
+    <p>Thursina Voice reach Gold Medal on International Bandung Choral Festival.</p>
+    <img src="https://i.imgur.com/Ptjd6YY.jpeg">
+  </div>
+
+</div>
+
+<script>
+
+let music = document.getElementById("bg-music");
+let btn = document.getElementById("music-btn");
+
+let playing = false;
+
+btn.onclick = function(){
+
+  if(!playing){
+    music.play();
+    btn.innerHTML="⏸";
+    playing=true;
+  }else{
+    music.pause();
+    btn.innerHTML="🎵";
+    playing=false;
+  }
+
+}
+
+</script>
+
+</body>
+</html>

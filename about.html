@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Valeriexi - About Us</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Alegreya&family=Lato&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:'Lato', sans-serif;
+margin:0;
+background:#5e60f0;
+}
+
+header{
+background:#161e8d;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+nav{
+background:#501fc4;
+text-align:center;
+padding:10px;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:rgb(107,132,214);
+}
+
+.container{
+padding:40px;
+text-align:center;
+max-width:900px;
+margin:auto;
+}
+
+h1,h2{
+font-family:'Alegreya', serif;
+}
+
+p{
+font-size:18px;
+line-height:1.6;
+}
+
+img{
+margin-top:20px;
+border-radius:12px;
+width:600px;
+max-width:90%;
+box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* MUSIC BUTTON */
+
+#music-btn{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#161e8d;
+color:white;
+font-size:24px;
+padding:12px 15px;
+border-radius:50%;
+cursor:pointer;
+box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+#music-btn:hover{
+background:#0f166a;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Valeriexi</h1>
+<p>The 10th Generation of Thursina IIBS</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="events.html">Events</a>
+<a href="achievements.html">Achievements</a>
+<a href="socials.html">Socials</a>
+<a href="educators.html">Educators</a>
+<a href="outing.html">Outing</a>
+</nav>
+
+<!-- MUSIC BUTTON -->
+<div id="music-btn">🎵</div>
+
+<!-- AUDIO -->
+<audio id="bg-music" loop>
+<source src="music/lean-on.mp3.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+<h2>About Us</h2>
+<h3>Lean On - Major Lazer & DJ Snake</h3>
+
+<p>
+Valeriexi represents the 10th generation of students at Thursina IIBS.
+We are a group of passionate learners committed to academic excellence,
+Quran memorization, leadership, and teamwork.
+</p>
+
+<p>
+Together we aim to grow not only in knowledge but also in character,
+discipline, friendship, and faith throughout our journey as students.
+</p>
+
+<img src="https://i.imgur.com/SmnO3nY.jpeg">
+<img src="https://i.imgur.com/HPSnC94.jpeg">
+<img src="https://i.imgur.com/KS8jL1T.jpeg">
+<img src="https://i.imgur.com/1kKzmXm.jpeg">
+
+</div>
+
+<script>
+
+let music = document.getElementById("bg-music");
+let btn = document.getElementById("music-btn");
+
+let playing = false;
+
+btn.onclick = function(){
+
+if(!playing){
+music.play();
+btn.innerHTML="⏸";
+playing=true;
+}else{
+music.pause();
+btn.innerHTML="🎵";
+playing=false;
+}
+
+}
+
+</script>
+
+</body>
+</html>
